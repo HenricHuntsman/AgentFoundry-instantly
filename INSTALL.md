@@ -27,6 +27,6 @@ On 18 October 2026, `npm ci --ignore-scripts --no-audit --no-fund`, `npm test` (
 
 Local deterministic code analysis differs from model inference. Provider, crawling and other network code exists in the repository. No API key is required for basic offline helpers; verify each feature's actual behavior before relying on a fully offline deployment.
 
-The former installation guide is preserved in [INSTALL.legacy.md](INSTALL.legacy.md). Its old Node/platform requirements and one-line install recommendations are historical, not current compatibility evidence.
+The former installation guide is preserved in [INSTALL.legacy.md](docs/history/INSTALL.legacy.md). Its old Node/platform requirements and one-line install recommendations are historical, not current compatibility evidence.
 
 See [README.md](README.md) for current scope and remaining work.

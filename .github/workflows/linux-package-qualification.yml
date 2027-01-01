@@ -1,7 +1,12 @@
 name: Linux package qualification
 on:
   push:
-    paths: [.github/workflows/linux-package-qualification.yml]
+    paths:
+      - .github/workflows/linux-package-qualification.yml
+      - package.json
+      - package-lock.json
+      - electron.js
+      - preload.js
   workflow_dispatch:
 permissions:
   contents: read

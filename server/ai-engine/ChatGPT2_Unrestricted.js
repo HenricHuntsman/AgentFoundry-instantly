@@ -22,7 +22,7 @@
  */
 
 const { Octokit } = require('@octokit/rest');
-const simpleGit = require('simple-git');
+const { simpleGit } = require('simple-git');
 const Database = require('better-sqlite3');
 const { v4: uuidv4 } = require('uuid');
 const validator = require('validator');
